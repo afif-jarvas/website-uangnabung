@@ -1,61 +1,233 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 💰 Website Uang Nabung
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="300" alt="Laravel Logo">
 </p>
 
-## About Laravel
+<p align="center">
+  <a href="https://github.com/afif-jarvas/website-uangnabung/actions">
+    <img src="https://img.shields.io/github/actions/workflow/status/afif-jarvas/website-uangnabung/tests.yml?label=build&style=flat-square" alt="Build Status">
+  </a>
+  <a href="https://packagist.org/packages/laravel/framework">
+    <img src="https://img.shields.io/packagist/v/laravel/framework?style=flat-square&label=laravel" alt="Laravel Version">
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" alt="License">
+  </a>
+</p>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 📖 Deskripsi
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+**Website Uang Nabung** adalah aplikasi web untuk membantu pengguna mencatat, memantau, dan mengelola tabungan secara digital. Dengan antarmuka yang sederhana dan intuitif, pengguna dapat membuat target tabungan, mencatat pemasukan dan pengeluaran, serta memantau perkembangan tabungan mereka secara real-time.
 
-## Learning Laravel
+Dibangun menggunakan **Laravel** sebagai framework backend, aplikasi ini cocok digunakan untuk kebutuhan manajemen tabungan pribadi maupun kelompok.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## ✨ Fitur
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- 🔐 **Autentikasi** — Registrasi dan login pengguna
+- 📊 **Dashboard** — Ringkasan saldo, pemasukan, dan pengeluaran
+- 💵 **Catat Tabungan** — Tambah, edit, dan hapus catatan tabungan
+- 🎯 **Target Tabungan** — Buat target dan pantau pencapaian
+- 📅 **Riwayat Transaksi** — Lihat histori pemasukan dan pengeluaran
+- 📱 **Responsif** — Tampilan yang nyaman di desktop maupun mobile
 
-## Laravel Sponsors
+---
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## 🛠️ Tech Stack
 
-### Premium Partners
+| Teknologi | Keterangan |
+|---|---|
+| [Laravel](https://laravel.com) | PHP Framework (Backend) |
+| [MySQL](https://www.mysql.com) | Database |
+| [Blade](https://laravel.com/docs/blade) | Template Engine |
+| [Bootstrap](https://getbootstrap.com) / Tailwind CSS | Styling (Frontend) |
+| [Composer](https://getcomposer.org) | PHP Dependency Manager |
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+---
 
-## Contributing
+## ✅ Prasyarat
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Pastikan sistem kamu sudah terpasang:
 
-## Code of Conduct
+- **PHP** >= 8.1
+- **Composer** >= 2.x
+- **MySQL** >= 5.7 atau MariaDB
+- **Node.js** >= 16.x & **NPM**
+- **Git**
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+---
 
-## Security Vulnerabilities
+## 🚀 Instalasi
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### 1. Clone Repository
 
-## License
+```bash
+git clone https://github.com/afif-jarvas/website-uangnabung.git
+cd website-uangnabung
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### 2. Install Dependency PHP
+
+```bash
+composer install
+```
+
+### 3. Install Dependency JavaScript
+
+```bash
+npm install
+```
+
+### 4. Salin File Konfigurasi
+
+```bash
+cp .env.example .env
+```
+
+### 5. Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 6. Konfigurasi Database
+
+Edit file `.env` dan sesuaikan konfigurasi database:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=uangnabung
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### 7. Jalankan Migrasi & Seeder
+
+```bash
+php artisan migrate --seed
+```
+
+### 8. Build Asset Frontend
+
+```bash
+npm run dev
+```
+
+### 9. Jalankan Server
+
+```bash
+php artisan serve
+```
+
+Aplikasi dapat diakses di **[http://localhost:8000](http://localhost:8000)**
+
+---
+
+## ⚙️ Konfigurasi Tambahan
+
+### Storage Link (untuk upload gambar)
+
+```bash
+php artisan storage:link
+```
+
+### Menjalankan Queue (jika digunakan)
+
+```bash
+php artisan queue:work
+```
+
+---
+
+## 🗄️ Struktur Database
+
+| Tabel | Deskripsi |
+|---|---|
+| `users` | Data pengguna |
+| `tabungans` | Data catatan tabungan |
+| `transaksis` | Riwayat pemasukan & pengeluaran |
+| `targets` | Target tabungan pengguna |
+
+---
+
+## 📁 Struktur Direktori
+
+```
+website-uangnabung/
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   └── Middleware/
+│   └── Models/
+├── database/
+│   ├── migrations/
+│   └── seeders/
+├── public/
+├── resources/
+│   ├── views/
+│   ├── css/
+│   └── js/
+├── routes/
+│   └── web.php
+├── .env.example
+├── composer.json
+└── README.md
+```
+
+---
+
+## 🧪 Testing
+
+```bash
+php artisan test
+```
+
+Atau menggunakan PHPUnit secara langsung:
+
+```bash
+./vendor/bin/phpunit
+```
+
+---
+
+## 🤝 Kontribusi
+
+Kontribusi sangat disambut! Berikut langkah-langkahnya:
+
+1. **Fork** repository ini
+2. Buat branch fitur baru: `git checkout -b fitur/nama-fitur`
+3. Commit perubahan: `git commit -m 'Tambah fitur: nama-fitur'`
+4. Push ke branch: `git push origin fitur/nama-fitur`
+5. Buat **Pull Request**
+
+Pastikan kode mengikuti standar PSR-12 dan sudah disertai test yang relevan.
+
+---
+
+## 🐛 Laporkan Bug
+
+Jika menemukan bug atau punya ide fitur baru, silakan buka [Issue](https://github.com/afif-jarvas/website-uangnabung/issues) baru.
+
+---
+
+## 📄 Lisensi
+
+Proyek ini dilisensikan di bawah [MIT License](LICENSE).
+
+---
+
+## 👤 Author
+
+**Afif Jarvas**
+
+- GitHub: [@afif-jarvas](https://github.com/afif-jarvas)
+
+---
+
+<p align="center">Dibuat dengan ❤️ menggunakan Laravel</p>

@@ -1,0 +1,153 @@
+/* ======================= MODAL OVERLAY STYLES ======================= */
+/* Ini adalah latar belakang gelap yang menutupi seluruh layar saat modal aktif */
+.modal-overlay {
+    position: fixed; /* Membuat elemen tetap di viewport */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Warna latar belakang gelap transparan */
+    display: flex; /* Menggunakan flexbox untuk memusatkan modal */
+    justify-content: center; /* Memusatkan secara horizontal */
+    align-items: center; /* Memusatkan secara vertikal */
+    z-index: 1000; /* Pastikan modal berada di atas elemen lain di halaman */
+    visibility: hidden; /* Sembunyikan modal secara default */
+    opacity: 0; /* Mulai dengan opacity 0 untuk efek fade-in */
+    transition: visibility 0.3s, opacity 0.3s; /* Efek transisi saat modal muncul/sembunyi */
+}
+
+/* Saat modal aktif, tampilkan dan atur opacity-nya */
+.modal-overlay.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* ======================= MODAL CARD (KOTAK PUTIH) STYLES ======================= */
+/* Ini adalah kotak putih berisi form signup */
+.modal-card {
+    background-color: var(--white); /* Menggunakan variabel warna putih Anda */
+    padding: 30px; /* Jarak padding di dalam kotak modal */
+    border-radius: var(--radius-10); /* Menggunakan variabel radius Anda untuk sudut melengkung */
+    box-shadow: var(--shadow-1); /* Menggunakan variabel shadow Anda untuk efek bayangan */
+    position: relative; /* Diperlukan untuk menempatkan tombol close secara absolut */
+    width: 100%; /* Lebar awal 100% */
+    max-width: 400px; /* Batas lebar maksimum untuk modal */
+    transform: translateY(-20px); /* Efek awal geser ke atas sedikit saat muncul */
+    transition: transform 0.3s ease-out; /* Transisi untuk efek geser */
+}
+
+/* Saat modal aktif, geser kembali ke posisi normal */
+.modal-overlay.active .modal-card {
+    transform: translateY(0);
+}
+
+/* ======================= MODAL CLOSE BUTTON STYLES ======================= */
+/* Tombol 'X' untuk menutup modal */
+.modal-close-btn {
+    position: absolute; /* Posisikan secara absolut di dalam modal-card */
+    top: 15px; /* Jarak dari atas */
+    right: 15px; /* Jarak dari kanan */
+    background: none; /* Tanpa latar belakang */
+    border: none; /* Tanpa border */
+    font-size: 2.5rem; /* Ukuran font (untuk simbol 'x') */
+    color: var(--rich-black-fogra-29-1); /* Menggunakan variabel warna gelap Anda */
+    cursor: pointer; /* Ubah kursor menjadi pointer saat di-hover */
+    line-height: 1; /* Mengatur tinggi baris agar 'x' tidak terdistorsi */
+    padding: 0; /* Hilangkan padding default */
+}
+
+/* ======================= MODAL HEADER STYLES ======================= */
+/* Judul utama modal */
+.modal-title {
+    font-size: var(--fs-3); /* Menggunakan variabel ukuran font Anda */
+    color: var(--rich-black-fogra-29-1); /* Menggunakan variabel warna gelap Anda */
+    margin-bottom: 10px; /* Jarak bawah judul */
+    text-align: center; /* Teks rata tengah */
+}
+
+/* Sub-judul modal */
+.modal-subtitle {
+    font-size: var(--fs-6); /* Menggunakan variabel ukuran font Anda */
+    color: var(--sonic-silver); /* Menggunakan variabel warna abu-abu Anda */
+    margin-bottom: 25px; /* Jarak bawah sub-judul */
+    text-align: center; /* Teks rata tengah */
+}
+
+/* ======================= MODAL FORM STYLES ======================= */
+/* Kontainer untuk setiap grup input (label + input) */
+.modal-form .form-group {
+    margin-bottom: 15px; /* Jarak antar grup input */
+}
+
+/* Input field di dalam modal */
+.modal-form .form-input {
+    width: 100%; /* Lebar penuh */
+    padding: 12px 15px; /* Padding di dalam input */
+    border: 1px solid var(--gainsboro); /* Menggunakan variabel warna abu-abu muda untuk border */
+    border-radius: var(--radius-5); /* Menggunakan variabel radius Anda untuk sudut input */
+    font-size: var(--fs-6); /* Menggunakan variabel ukuran font Anda */
+    color: var(--rich-black-fogra-29-1); /* Menggunakan variabel warna gelap Anda */
+}
+
+/* Gaya untuk placeholder input */
+.modal-form .form-input::placeholder {
+    color: var(--cadet-gray); /* Menggunakan variabel warna abu-abu Anda */
+}
+
+/* Gaya saat input sedang fokus (diklik/diisi) */
+.modal-form .form-input:focus {
+    outline: none; /* Hilangkan outline default browser */
+    border-color: var(--coquelicot); /* Menggunakan variabel warna aksen Anda untuk border */
+}
+
+/* Tombol submit form di modal */
+.modal-submit-btn {
+    margin-top: 20px; /* Jarak atas tombol submit */
+    width: 100%; /* Lebar penuh */
+    padding: 12px 0; /* Padding untuk tombol */
+    font-size: var(--fs-5); /* Ukuran font tombol */
+}
+
+/* ======================= MODAL FOOTER TEXT STYLES ======================= */
+/* Teks di bagian bawah modal (misal "Sudah punya akun?") */
+.modal-footer-text {
+    font-size: var(--fs-6); /* Ukuran font teks */
+    color: var(--sonic-silver); /* Menggunakan variabel warna abu-abu Anda */
+    margin-top: 25px; /* Jarak atas teks */
+    text-align: center; /* Teks rata tengah */
+}
+
+/* Link di bagian footer modal (misal "Masuk di sini") */
+.modal-footer-text .toggle-form {
+    font-size: var(--fs-6); /* Pastikan ukuran font sama dengan teks sekitarnya */
+    font-weight: var(--fw-700); /* Menggunakan variabel ketebalan font Anda */
+    color: var(--coquelicot); /* Menggunakan variabel warna aksen Anda */
+    text-decoration: none; /* Hilangkan underline default */
+    position: relative; /* Diperlukan untuk efek underline kustom */
+    display: inline-block; /* Agar efek underline kustom berfungsi baik */
+}
+
+/* Efek underline kustom */
+.modal-footer-text .toggle-form::before {
+    content: ""; /* Diperlukan untuk pseudo-element */
+    position: absolute;
+    bottom: 0; /* Posisikan di bawah teks */
+    left: 0;
+    width: 0; /* Lebar awal 0 */
+    height: 1px; /* Tinggi underline */
+    background-color: var(--coquelicot); /* Warna underline */
+    transition: width var(--transition-1); /* Efek transisi lebar */
+}
+
+/* Lebarkan underline saat link di-hover atau fokus */
+.modal-footer-text .toggle-form:is(:hover, :focus)::before {
+    width: 100%;
+}
+
+/* ======================= ERROR MESSAGE STYLES (Opsional, jika Anda mengaktifkan @error di Blade) ======================= */
+.error-message {
+    color: hsl(0, 100%, 50%); /* Warna merah cerah */
+    font-size: 1.3rem; /* Ukuran font lebih kecil dari teks normal */
+    margin-top: 5px; /* Jarak atas pesan error */
+    display: block; /* Tampilkan sebagai block agar di baris baru */
+}
